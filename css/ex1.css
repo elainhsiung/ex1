@@ -4,7 +4,12 @@
 body{
 	text-align: center; /* 文字置中 */
     background-color: #fee0ee; /* 背景顏色 */
-    color: #5a5a5a; /*文字顏色*/
+    background-image: url("../images/(3).jpg"); /* 背景圖片 */
+    background-size: cover; /* 填滿畫面 */
+    background-position: center; /* 置中 */
+    background-repeat: no-repeat; /* 不重複 */
+    background-attachment: fixed; /* 捲動時背景固定 */
+	color: #5a5a5a; /*文字顏色*/
     padding: 0; /*去除邊框*/
 	margin: 0; /*去除邊框*/
 	 font-family: "Chiron GoRound TC", sans-serif;
@@ -13,12 +18,12 @@ body{
 
 /*nav 整條欄位顏色*/
 nav{
-	background: #ffb7d9;
+	background: #aff2ff;
 }
 
 /*nav a 針對文字底色更改*/
 nav a{
-	background: #fca2cc;
+	background: #a6dee9;
     padding: 20px;
     display: inline-block;
 
@@ -54,12 +59,12 @@ article img{
 /*滑鼠滑過去的模式*/
 article a:hover{
 	color:#ffffff;
-	background: #fca2cc;
+	background: #aff2ff;
 }
 /*滑鼠點擊的模式*/
 article a:active{
 	color:#5a5a5a;
-	background: #ff62ab;
+	background: #a6dee9;
 
 }
 
